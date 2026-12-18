@@ -1,0 +1,7 @@
+fastapi>=0.110,<0.116
+pydantic>=2.6,<3
+uvicorn>=0.27,<0.35
+httpx>=0.24,<0.28
+pytest>=7,<9
+ruff>=0.8,<0.15
+mypy>=1.13,<2
